@@ -420,9 +420,14 @@
 }
 @keyframes brush-sweep {
   0% {
+    visibility: visible;
     transform: translateX(-115%) skewX(-12deg);
   }
+  99.9% {
+    visibility: visible;
+  }
   100% {
+    visibility: hidden;
     transform: translateX(260%) skewX(-12deg);
   }
 }

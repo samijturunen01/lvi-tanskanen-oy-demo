@@ -115,9 +115,9 @@ export function HomePage() {
       </section>
 
       <section aria-labelledby="simo-title" className="py-16 lg:py-24">
-        <div className="wrap grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-16">
-          <figure className="lean-frame-soft relative aspect-[4/5] max-w-md overflow-hidden bg-sand lg:max-w-none" data-reveal>
-            <ResponsiveImage name="pakettiauto-vanha" alt="LVI Tanskasen pakettiauto, kyljessä teksti Putkimies myös iltaisin" sizes="(min-width: 1024px) 34vw, (min-width: 640px) 28rem, calc(100vw - 2.5rem)" fill imgClassName="h-full w-full object-cover object-[8%_50%]" />
+        <div className="wrap grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-16">
+          <figure className="lean-frame-soft relative aspect-[16/10] overflow-hidden bg-sand" data-reveal>
+            <ResponsiveImage name="pakettiauto-vanha" alt="LVI Tanskasen pakettiauto, kyljessä teksti Putkimies myös iltaisin" sizes="(min-width: 1024px) 34vw, calc(100vw - 2.5rem)" fill imgClassName="h-full w-full object-cover object-[0%_50%]" />
           </figure>
           <div>
             <SectionHeading id="simo-title" eyebrow="Kuka tekee" title={<>Moro! Olen Simo Tanskanen.</>}>

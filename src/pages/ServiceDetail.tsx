@@ -45,7 +45,9 @@ const heroTitles: Record<ServiceId, ReactNode> = {
 
 function ServiceDetail({ id }: { id: ServiceId }) {
   const s = serviceById[id]
-  const pair = works.find((w) => w.service === id && w.beforeAfter)?.beforeAfter
+  const pairWork = works.find((w) => w.service === id && w.beforeAfter)
+  const pair = pairWork?.beforeAfter
+  const gallery = s.photos.filter((p) => p.name !== pair?.before.name && p.name !== pair?.after.name)
   const others = services.filter((o) => o.id !== id)
   const quote = `/yhteystiedot?palvelu=${s.formValue}#lomake`
 
@@ -113,14 +115,19 @@ function ServiceDetail({ id }: { id: ServiceId }) {
           <SectionHeading id="kuvat-title" eyebrow="Työnäytteitä" title="Kuvia omista kohteista">
             <p>Kaikki kuvat ovat LVI Tanskasen omista töistä.</p>
           </SectionHeading>
-          {pair ? (
-            <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-center">
-              <BeforeAfter before={pair.before} after={pair.after} aspect="aspect-[4/5] sm:aspect-square" sizes="(min-width: 1024px) 40vw, calc(100vw - 2.5rem)" />
-              <p className="text-muted lg:max-w-sm">Siirrä jakajaa ja vertaa ennen- ja jälkeen-kuvaa samasta kohteesta.</p>
+          {pair && pairWork ? (
+            <div className="mt-10 grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-16">
+              <BeforeAfter before={pair.before} after={pair.after} aspect="aspect-[4/5] sm:aspect-square" sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)" />
+              <div>
+                <p className="eyebrow text-orange-deep">Ennen ja jälkeen</p>
+                <h3 className="display-md mt-3">{pairWork.title}</h3>
+                <p className="mt-4 text-muted">{pairWork.text}</p>
+                <p className="mt-4 text-sm text-muted">Siirrä jakajaa ja vertaa ennen- ja jälkeen-kuvaa samasta kohteesta.</p>
+              </div>
             </div>
           ) : null}
           <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3">
-            {s.photos.map((p) => (
+            {gallery.map((p) => (
               <li key={p.name}>
                 <figure>
                   <div className="relative aspect-[4/5] overflow-hidden bg-sand">

@@ -24,7 +24,7 @@ export function Hero() {
 
   return (
     <section className="paper-grain relative overflow-hidden border-b border-line" aria-labelledby="hero-title">
-      <div className="wrap grid gap-6 pt-6 pb-8 sm:pt-10 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] lg:items-center lg:gap-12 lg:py-10 xl:gap-16">
+      <div className="wrap grid gap-4 pt-4 pb-8 sm:gap-6 sm:pt-10 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] lg:items-center lg:gap-12 lg:py-10 xl:gap-16">
         <div className="relative z-10">
           <p className="eyebrow text-orange-deep">Joensuu ja Pohjois-Karjala</p>
           <h1 id="hero-title" className="display-xl mt-3 sm:mt-4">
@@ -68,7 +68,7 @@ export function Hero() {
 
         {/* The collage: owner + two finished jobs. Fixed heights by viewport keep it in the first screen. */}
         <div className="relative" aria-label="Kuvia LVI Tanskasen töistä" role="group">
-          <div className="grid h-[clamp(9.5rem,27svh,17rem)] grid-cols-[1.05fr_1fr_1fr] gap-2 sm:h-[clamp(15rem,40svh,24rem)] lg:h-[min(36rem,calc(100svh-12rem))] lg:grid-cols-[1.15fr_1fr] lg:grid-rows-2 lg:gap-3">
+          <div data-hero-photos className="grid h-[clamp(9.5rem,26svh,17rem)] grid-cols-[1.05fr_1fr_1fr] gap-2 sm:h-[clamp(15rem,40svh,24rem)] lg:h-[min(36rem,calc(100svh-12rem))] lg:grid-cols-[1.15fr_1fr] lg:grid-rows-2 lg:gap-3">
             <figure className="lean-frame relative overflow-hidden bg-sand lg:row-span-2">
               <ResponsiveImage
                 name="simo"
@@ -89,7 +89,7 @@ export function Hero() {
           {/* Decorative: the orange edge and the one-time brush sweep. */}
           <span aria-hidden="true" className="hero-edge pointer-events-none absolute -bottom-2 left-[-0.6rem] h-2/3 w-2.5 origin-bottom bg-orange [transform:skewX(-7deg)] max-lg:hidden" />
           <span aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-            <span className="hero-sweep absolute inset-y-[-10%] left-0 w-[30%] bg-orange [transform:translateX(-115%)_skewX(-12deg)]" />
+            <span className="hero-sweep invisible absolute inset-y-[-10%] left-0 w-[30%] bg-orange [transform:translateX(-115%)_skewX(-12deg)]" />
           </span>
           <p className="mt-3 flex items-center gap-2 text-sm text-muted sm:hidden">
             <Stars className="text-orange" /> {googleRating.rating} Googlessa · {owner.experience}

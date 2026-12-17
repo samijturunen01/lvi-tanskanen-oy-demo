@@ -152,7 +152,7 @@ export function Layout() {
                 <PhoneLink phone={site.business.phone} location="footer" className="nowrap font-semibold text-white hover:underline" /> <span className="text-sm">(myös WhatsApp)</span>
               </li>
               <li>
-                <EmailLink email={site.business.email} location="footer" className="break-all text-white hover:underline" />
+                <EmailLink email={site.business.email} location="footer" className="text-[0.88rem] break-all text-white hover:underline" />
               </li>
               <li className="pt-2 text-sm">Toiminta-alue: Joensuu ja Pohjois-Karjala</li>
             </ul>

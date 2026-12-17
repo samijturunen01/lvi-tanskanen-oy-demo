@@ -124,22 +124,22 @@ export const site = {
   business: {
     // legalName, businessId, phone, email and address: src/content/business.json (TALOS-managed facts)
     ...businessFacts,
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    areaServed: ['Joensuu', 'Pohjois-Karjala'],
+    sameAs: ['https://www.facebook.com/LVI.Tanskanen'],
+    schemaType: 'Plumber',
   },
   seo: {
     titleTemplate: '%s | LVI Tanskanen Oy',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'LVI Tanskanen – kodin isot ja pienet LVI-työt Joensuussa ja Pohjois-Karjalassa',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-17',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -147,6 +147,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['barlow-condensed-latin-800-italic', 'montserrat-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig

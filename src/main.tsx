@@ -1,6 +1,9 @@
 import { startTransition, StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router'
+import '@fontsource/barlow-condensed/700.css'
+import '@fontsource/barlow-condensed/800-italic.css'
+import '@fontsource-variable/montserrat/wght.css'
 import { App } from './app/App'
 import './styles/index.css'
 

@@ -1,1 +1,298 @@
-{}
+{
+  "simo": {
+    "width": 1500,
+    "height": 1599,
+    "widths": [
+      400,
+      600,
+      800,
+      1100,
+      1500
+    ],
+    "fallback": 800
+  },
+  "pakettiauto-uusi": {
+    "width": 640,
+    "height": 480,
+    "widths": [
+      480,
+      640
+    ],
+    "fallback": 640
+  },
+  "pakettiauto-vanha": {
+    "width": 1400,
+    "height": 770,
+    "widths": [
+      640,
+      960,
+      1400
+    ],
+    "fallback": 960
+  },
+  "ilp-pakettiauto": {
+    "width": 1000,
+    "height": 1204,
+    "widths": [
+      400,
+      640,
+      1000
+    ],
+    "fallback": 1000
+  },
+  "uudis-lattia-1": {
+    "width": 720,
+    "height": 960,
+    "widths": [
+      400,
+      720
+    ],
+    "fallback": 720
+  },
+  "uudis-viemarit": {
+    "width": 720,
+    "height": 960,
+    "widths": [
+      400,
+      720
+    ],
+    "fallback": 720
+  },
+  "uudis-lattia-2": {
+    "width": 720,
+    "height": 960,
+    "widths": [
+      400,
+      720
+    ],
+    "fallback": 720
+  },
+  "uudis-lattia-3": {
+    "width": 960,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960
+    ],
+    "fallback": 960
+  },
+  "kupari-1": {
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      480,
+      900,
+      1400
+    ],
+    "fallback": 900
+  },
+  "kupari-2": {
+    "width": 1100,
+    "height": 1467,
+    "widths": [
+      400,
+      720,
+      1100
+    ],
+    "fallback": 1100
+  },
+  "kasvihuone": {
+    "width": 988,
+    "height": 892,
+    "widths": [
+      480,
+      720,
+      988
+    ],
+    "fallback": 988
+  },
+  "sailio": {
+    "width": 964,
+    "height": 852,
+    "widths": [
+      480,
+      720,
+      964
+    ],
+    "fallback": 964
+  },
+  "tekninen-ennen": {
+    "width": 436,
+    "height": 860,
+    "widths": [
+      360,
+      436
+    ],
+    "fallback": 436
+  },
+  "tekninen-jalkeen": {
+    "width": 444,
+    "height": 864,
+    "widths": [
+      360,
+      444
+    ],
+    "fallback": 444
+  },
+  "viemari-ennen": {
+    "width": 488,
+    "height": 708,
+    "widths": [
+      360,
+      488
+    ],
+    "fallback": 488
+  },
+  "viemari-jalkeen": {
+    "width": 492,
+    "height": 708,
+    "widths": [
+      360,
+      492
+    ],
+    "fallback": 492
+  },
+  "nousujohto-ennen": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "nousujohto-jalkeen": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "mokki-1": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "mokki-2": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "suihku-runko": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "suihku-valmis": {
+    "width": 496,
+    "height": 892,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "wc-runko": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "wc-valmis": {
+    "width": 496,
+    "height": 896,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "uudis-asennukset": {
+    "width": 988,
+    "height": 612,
+    "widths": [
+      480,
+      720,
+      988
+    ],
+    "fallback": 988
+  },
+  "ilp-ulko-1": {
+    "width": 708,
+    "height": 648,
+    "widths": [
+      400,
+      708
+    ],
+    "fallback": 708
+  },
+  "ilp-sisa": {
+    "width": 600,
+    "height": 360,
+    "widths": [
+      400,
+      600
+    ],
+    "fallback": 600
+  },
+  "ilp-ulko-2": {
+    "width": 384,
+    "height": 360,
+    "widths": [
+      384
+    ],
+    "fallback": 384
+  },
+  "kattila-ennen": {
+    "width": 496,
+    "height": 809,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "kattila-jalkeen": {
+    "width": 496,
+    "height": 809,
+    "widths": [
+      360,
+      496
+    ],
+    "fallback": 496
+  },
+  "nuohous-ennen": {
+    "width": 408,
+    "height": 408,
+    "widths": [
+      408
+    ],
+    "fallback": 408
+  },
+  "nuohous-jalkeen": {
+    "width": 408,
+    "height": 408,
+    "widths": [
+      408
+    ],
+    "fallback": 408
+  }
+}

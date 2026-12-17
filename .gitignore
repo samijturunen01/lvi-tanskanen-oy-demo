@@ -29,3 +29,7 @@ source-assets/stock
 # Raw photos unpacked from Facebook bundles: may show licence plates or other personal data.
 # Copy the photos you use to source-assets/original/ only after blurring them.
 source-assets/facebook-raw
+
+# Raw research material (Google Business Profile downloads, saved Facebook post texts)
+source-assets/google-raw
+source-assets/research

@@ -1,7 +1,7 @@
 {
-  "legalName": "",
-  "businessId": "",
-  "phone": "",
-  "email": "",
-  "address": { "street": "", "postalCode": "", "city": "", "country": "FI" }
+  "legalName": "LVI Tanskanen Oy",
+  "businessId": "3618384-9",
+  "phone": "044 972 2865",
+  "email": "simo.tanskanen@lvi-tanskanen.com",
+  "address": { "street": "", "postalCode": "80260", "city": "Joensuu", "country": "FI" }
 }

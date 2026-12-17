@@ -98,7 +98,7 @@ tests) ✓. Review shots inspected (desktop 1440 and phone 390, brand check, int
 
 ## Deployment status
 
-See the table at the top. Deploy workflow gated by `DEPLOY_ENABLED=true` (set only on this repository).
+Deployed 17.12.2026 by GitHub Actions (CI ✓, Deploy to GitHub Pages ✓). Pages source: GitHub Actions; `DEPLOY_ENABLED=true` set only on this repository. Live check: every route returns 200, robots `noindex, nofollow`; `LIVE_URL=https://samijturunen01.github.io npx playwright test --project=desktop --project=mobile` → 144 passed, 8 skipped.
 
 ## Next recommended action
 
